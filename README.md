@@ -1,3 +1,6 @@
+> [!CAUTION]
+> This software is now being maintained on [Codeberg](https://codeberg.org/scip/emacs-skel/).
+
 # emacs-skel
 
 Default emacs config for new users.
