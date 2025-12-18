@@ -1,6 +1,6 @@
 ;; * Default emacs config  -*-emacs-lisp-*-
 ;;
-;; https://github.com/TLINDEN/emacs-skel
+;; https://codeberg.org/scip/emacs-skel
 
 ;; * Enable Fontlock-mode (colours) in gui mode
 ;; see: https://www.emacswiki.org/emacs/CustomizingBoth
